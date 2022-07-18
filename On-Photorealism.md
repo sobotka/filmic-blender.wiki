@@ -5,3 +5,5 @@ Briefly, when some say the rather horribly overloaded word "Filmic", it is utter
 The impact of this is remarkably complex, even at this most basic level.
 
 As a mixture of electromagnetic energy hit the film of a specific wavelength composition, it would expose the sensitive layers accordingly. If a mixture had a spectral composition that was close to the dye layer sensitivity, it would expose and, as a result, attenuate in density more rapidly. This is not quite as simple as merely meaning that as the dyes attenuated the "colours" faded, which they did, but rather that as the channels attenuate, some mixtures became actually _more chroma laden_, en route to gradually being mixed with achromatic light overall.
+
+It should be noted that in the discussion of film dye densities, or some conflated idea around "curves" in mixing and matching layered subtractive approaches versus purely additive light mechanics, the nature of any "curve" should be scrutinized as to meaning in terms of impact on the audience looking at the work. There has been a dearth of discussion on this front, extending up to absolute conflation of what "curves" do.
