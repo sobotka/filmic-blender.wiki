@@ -8,7 +8,7 @@ On a technical level, I would consider the image _formed_ via these mechanics. I
 
 As an example, I'd expect an image that was converted via some black and white processing to maintain the attenuating / cross talk characteristics. That is, it would be for example, a greyscale version of the post-formed image, not a greyscale representation of the open domain tristimulus in the render model.
 
-Similarly, it seems logical to me to linearize the post-formed image, maintaining the cross talk characteristics, and then reprojecting the post formed image into a medium such as EDR.
+Similarly, it seems logical to me to take the post-formed image tristimulus relative to the observed medium to a relative, closed domain uniform tristimulus range. This has the effect of maintaining the cross talk characteristics, and then reprojects the uniform / linear post formed image tristimulus into a medium such as EDR.
 
 For the other outputs included in this repository, this is _exactly_ the guiding principle behind the transformations. The post-formed image is linearized via a simplistic power function, and then re-encoded for the alternative displays. This asserts one side of the "colour managed" approach because the tristimulus values in the source post formed image are maintained across the mediums supported. More ideally, an _appearance_ based definition of colour could be harnessed to assert that the _appearance_ of the post formed image is maintained across the supported outputs.
 
